@@ -1,1 +1,3 @@
-Welcome to the Cub3d wiki!
+## Table of contents
+- Branch naming convention
+- Commit message convention
