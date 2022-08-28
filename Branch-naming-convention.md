@@ -12,8 +12,8 @@
 ## 3) feature branch
 - 새로운 기능 개발 및 버그 수정이 필요할 때마다 develop 브랜치로부터 분기
 - 개발이 완료되면 develop 브랜치로 merge 하여 다른 사람들과 공유
-- feature/front/{issue-number}-기능요약
-  - ex) feature/front/#77-login, feature/back/#77-login-api
+- feature/기능요약/{issue-number}
+  - ex) feature/login/#77
 - 기능 요약 부분에서 띄어쓰기는 - 를 이용하여 작성
   - ex) loginApi (X) login-api (O)
 
